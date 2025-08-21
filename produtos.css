@@ -1,0 +1,381 @@
+*{
+    margin: 0;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    
+}
+#cabeçalho{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 12vh;
+    position: fixed;
+    background-color: white;
+    top: 0;
+}
+#elementosCabeçalho{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 50%;
+}
+#logo{
+    font-size: 28px;
+    font-weight: 600;
+    color: #FC81A0;
+    margin-left: 2%;
+}
+#inicio{
+    font-size: 18px;
+    font-weight: 500;
+    color: #969696;
+    cursor: pointer;
+    text-decoration: none;
+}
+#inicio:hover{
+    color: #FF0080;
+}
+#produtos{
+    font-size: 18px;
+    font-weight: 500;
+    color: #969696;
+    list-style: none;
+    cursor: pointer;
+    text-decoration: none;
+}
+#produtos:hover{
+    color: #FF0080;
+}
+#quemSomos{
+    font-size: 18px;
+    font-weight: 500;
+    color: #969696;
+    cursor: pointer;
+    text-decoration: none;
+}
+#quemSomos:hover{
+    color: #FF0080;
+}
+#contato{
+    font-size: 18px;
+    font-weight: 500;
+    color: #969696;
+    cursor: pointer;
+    text-decoration: none;
+}
+#contato:hover{
+    color: #FF0080;
+}
+#buscar{
+    height: 3vh;
+    width: 25%;
+    border-radius: 5px;
+    border: 2px solid #FC81A0;
+    padding-left: 10px;
+    cursor: pointer;
+}
+#buscar:focus{
+    outline: 1px solid #FC81A0;
+}
+#checkboxCarrinho{
+    width: 28px;
+    height: 28px;
+    position: absolute;
+    right: 1.2%;
+    z-index: 100;
+    opacity: 0;
+}
+
+aside{
+    width: 20%;
+    height: 100vh;
+    position: fixed;
+    right: -20%;
+    top: 0%;
+    transition: 0.5s;
+    background-color: #FC81A0;
+    z-index: 10;
+}
+#divAside{
+    display: flex;
+    margin-top: 12%;
+    margin-left: 10%;
+}
+#svgX{
+   position: absolute;
+    fill: white;
+    height: 25px;
+    width: 25px;
+    display: flex;
+    top: 35px;
+    right: 25px;
+}
+#seuCarrinho{
+    color: white;
+    margin-left: 2%;
+}
+#svgCarrinhoAside{
+    fill: white;
+    height: 22px;
+    width: 22px;
+    
+}
+#seucarrinhoEstaVazio{
+    text-align: center;
+    margin-top: 90%;
+}
+#seucarrinhoestavazio2{
+    color: white;
+    font-size: 18px;
+}
+#svgCarrinhoAside2{
+    fill: white;
+    height: 60px;
+    width: 60px;
+}
+#checkboxCarrinho:checked ~aside{
+    right: 0%;
+}
+
+#svgCarrinho{
+    fill: #FC81A0; 
+    height: 25px;
+    width: 25px;
+    cursor: pointer;
+}
+#sgvPessoa{
+    height: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+#queridinhos{
+    color: #FC81A0;
+    font-size: 28px;
+    font-weight: 600;
+    margin-left: 2%;
+    margin-top: 7%;
+}
+#queridinhos1{
+    width: 20%;
+    height: 20%;
+    display: flex;
+    margin-left: 5%;
+}
+#comprar{
+    background-color: #FC81A0;
+    border-radius: 5px;
+    color: white;
+    justify-content: center;
+    display: flex;
+    font-size: 15px;
+    width: 180px;
+    height: 35px;
+    align-items: center;
+
+}
+#gelDeLimpeza{
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 25px;
+    color: black;
+}
+#limpadorSuave{
+    font-size: 15px;
+    margin-top: 2%;
+    color: black;
+
+}
+#preço{
+    font-size: 18px;
+    font-weight: 600; 
+    margin-top: 3%;
+    color: black;
+
+}
+#carrinhoComprar{
+    background-color: #FC81A0;
+    border-radius: 5px;
+    justify-content: center;
+    display: flex;
+    width: 15%;
+    height: 35px;
+    align-items: center;
+}
+#svgCarrinhoComprar{
+    fill: white;
+    height: 18px;
+    width: 18px;
+}
+#comprarCarrinho{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 5%;
+}
+#queridinhosGabiskin1{
+    width: 100%;
+    margin-top: 2%;
+
+}
+#osQueridinhosProdutos{
+    display: flex;
+    gap: 30px;
+}
+#tonificacao{
+    color: #FC81A0;
+    font-size: 28px;
+    font-weight: 600;
+    margin-left: 2%;
+    margin-top: 2%;
+}
+
+
+
+
+
+
+#rodape{
+    width: 100%;
+    height: 30vh;
+    background-color: #FC81A0;
+    display: flex;
+    margin-top: 5%;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding-top: 3%;
+}
+#logoRodape{
+    font-size: 28px;
+    font-weight: 600;
+    color: white;
+    margin-left: 5%;
+    padding-top: 4%;
+}
+#sobreNos{
+    font-size: 14px;
+    color: white;
+    margin-left: 5%;
+    padding-top: 2%;
+}
+#centraldeAjuda{
+    font-size: 14px;
+    color: white;
+    margin-left: 5%;
+    padding-top: 1%;
+}
+#trocaseDevoluções{
+    font-size: 14px;
+    color: white;
+    margin-left: 5%;
+    padding-top: 1%;
+}
+#regulamentos{
+    font-size: 14px;
+    color: white;
+    margin-left: 5%;
+    padding-top: 1%;
+}
+#cademeupedido{
+    font-size: 14px;
+    color: white;
+    margin-left: 5%;
+    padding-top: 1%;
+}
+#svgInsta{
+    fill: white;
+    width: 40px;
+    height: 40px;
+}
+#svgYoutube{
+    fill: white;
+    width: 40px;
+    height: 40px;
+}
+#svgTiktok{
+    fill: white;
+    width: 40px;
+    height: 40px;
+}
+#svgRodape{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+   width: 100%;
+   margin-bottom: 50%;
+}
+#rodapeRedesSociais{
+    width: 9%;
+}
+#voltaraoTopo{
+    color: white;
+    
+   text-decoration: none;
+}
+#formasDepagamento1{
+    font-size: 18px;
+    color: white;
+    font-weight: 550;
+}
+#svgVisa{
+    fill: white;
+    width: 40px;
+    height: 40px;  
+}
+#svgMastercard{
+    fill: white;
+    width: 40px;
+    height: 40px; 
+}
+#svgAmex{
+    fill: white;
+    width: 40px;
+    height: 40px;  
+}
+#svgPix{
+    fill: white;
+    width: 40px;
+    height: 40px;   
+}
+#rodape2{
+    width: 100%;
+    height: 15vh;
+    background-color: #FC81A0; 
+    text-align: center;
+    padding-top: 2%;
+}
+#politicaEprivacidade{
+    font-size: 14px;
+    color: white;
+}
+#todosos{
+    font-size: 14px;
+    color: white;
+}
+#contato1{
+    font-size: 14px;
+    color: white;
+}
+#setaLado{
+    width: 14px;
+    height: 14x;
+}
+#informacoesRodape{
+    width: 12%;
+}
+#setaCima{
+    width: 14px;
+    height: 14x;
+}
+#divdosProdutos{
+    width: 225px;
+    height: 482px;
+}
+#produtosImagens{
+    width: 200px;
+    height: 300px;
+}

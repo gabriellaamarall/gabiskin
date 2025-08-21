@@ -1,0 +1,392 @@
+*{
+    margin: 0;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    
+}
+#cabeçalho{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 12vh;
+    position: fixed;
+    z-index: 600000;
+    background-color: white;
+    top: 0;
+}
+#elementosCabeçalho{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 50%;
+}
+#logo{
+    font-size: 28px;
+    font-weight: 600;
+    color: #FC81A0;
+    margin-left: 2%;
+}
+#inicio{
+    font-size: 18px;
+    font-weight: 500;
+    color: #969696;
+    cursor: pointer;
+    text-decoration: none;
+}
+#inicio:hover{
+    color: #FF0080;
+}
+#produtos{
+    font-size: 18px;
+    font-weight: 500;
+    color: #969696;
+    list-style: none;
+    cursor: pointer;
+    text-decoration: none;
+}
+#produtos:hover{
+    color: #FF0080;
+}
+#quemSomos{
+    font-size: 18px;
+    font-weight: 500;
+    color: #969696;
+    cursor: pointer;
+    text-decoration: none;
+}
+#quemSomos:hover{
+    color: #FF0080;
+}
+#contato{
+    font-size: 18px;
+    font-weight: 500;
+    color: #969696;
+    cursor: pointer;
+    text-decoration: none;
+}
+#contato:hover{
+    color: #FF0080;
+}
+#buscar{
+    height: 3vh;
+    width: 25%;
+    border-radius: 5px;
+    border: 2px solid #FC81A0;
+    padding-left: 10px;
+    cursor: pointer;
+    background-image: url("image 4 (1).png"); 
+}
+#buscar:focus{
+    outline: 1px solid #FC81A0;
+}
+
+
+#checkboxCarrinho{
+    width: 28px;
+    height: 28px;
+    position: absolute;
+    right: 1.2%;
+    z-index: 100;
+    opacity: 0;
+}
+
+aside{
+    width: 20%;
+    height: 100vh;
+    position: fixed;
+    right: -20%;
+    top: 0%;
+    transition: 0.5s;
+    background-color: #FC81A0;
+    z-index: 10;
+}
+#divAside{
+    display: flex;
+    margin-top: 12%;
+    margin-left: 10%;
+}
+#svgX{
+   position: absolute;
+    fill: white;
+    height: 25px;
+    width: 25px;
+    display: flex;
+    top: 35px;
+    right: 25px;
+}
+#seuCarrinho{
+    color: white;
+    margin-left: 2%;
+}
+#svgCarrinhoAside{
+    fill: white;
+    height: 22px;
+    width: 22px;
+    
+}
+#seucarrinhoEstaVazio{
+    text-align: center;
+    margin-top: 90%;
+}
+#seucarrinhoestavazio2{
+    color: white;
+    font-size: 18px;
+}
+#svgCarrinhoAside2{
+    fill: white;
+    height: 60px;
+    width: 60px;
+}
+#checkboxCarrinho:checked ~aside{
+    right: 0%;
+}
+
+#svgCarrinho{
+    fill: #FC81A0; 
+    height: 25px;
+    width: 25px;
+    cursor: pointer;
+}
+#sgvPessoa{
+    height: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+#cadastro{
+    width: 100%;
+    height: 30vh;
+    background-color: white;
+    margin-top: 15vh;
+    display: flex;
+    justify-content: center;
+}
+#escolhaUmaOpcao{
+    font-size: 16px;
+    color: #FC81A0;
+    font-weight: 700;
+}
+#div1cadastro{
+    margin-top: 6%;
+}
+#divReceber{
+    border: 2px solid #FC81A0;
+    width: 320px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    border-radius: 5px;
+}
+#receberCodigo{
+    font-size: 16px;
+    color: #FC81A0;
+    font-weight: 700;
+    
+}
+#divEntrarcomEmail{
+    border: 2px solid #FC81A0;
+    width: 320px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    border-radius: 5px;
+    margin-top: 5px;
+}
+#entrarComEmail{
+    font-size: 16px;
+    color: #FC81A0;
+    font-weight: 700;  
+}
+#exGmail{
+    color: #b6b6b6;
+}
+#ColoqueseuEmail{
+    border: 2px solid #b6b6b6;
+    width: 320px;
+    height: 40px;
+    text-align: center;
+    border-radius: 5px;
+}
+#ColoqueseuEmail:focus{
+    outline: 1px solid white;
+}
+#voltarEnviar{
+    display: flex;  
+    gap: 30px;
+    margin-top: 5px;
+    justify-content: space-between;
+}
+#VoltarBtn{
+    border-radius: 5px;
+    background-color: #FC81A0;
+    color: white;
+    width: 40%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+#EnviarBtn{
+    border-radius: 5px;
+    background-color: #FC81A0;
+    color: white;
+    width: 40%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+   
+}
+#div2Cadastro{
+    margin-left: 5%;
+}
+
+
+
+
+
+
+
+
+
+
+
+#rodape{
+    width: 100%;
+    height: 30vh;
+    background-color: #FC81A0;
+    display: flex;
+    margin-top: 5%;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding-top: 3%;
+}
+#logoRodape{
+    font-size: 28px;
+    font-weight: 600;
+    color: white;
+    margin-left: 5%;
+    padding-top: 4%;
+}
+#sobreNos{
+    font-size: 14px;
+    color: white;
+    margin-left: 5%;
+    padding-top: 2%;
+}
+#centraldeAjuda{
+    font-size: 14px;
+    color: white;
+    margin-left: 5%;
+    padding-top: 1%;
+}
+#trocaseDevoluções{
+    font-size: 14px;
+    color: white;
+    margin-left: 5%;
+    padding-top: 1%;
+}
+#regulamentos{
+    font-size: 14px;
+    color: white;
+    margin-left: 5%;
+    padding-top: 1%;
+}
+#cademeupedido{
+    font-size: 14px;
+    color: white;
+    margin-left: 5%;
+    padding-top: 1%;
+}
+#svgInsta{
+    fill: white;
+    width: 40px;
+    height: 40px;
+}
+#svgYoutube{
+    fill: white;
+    width: 40px;
+    height: 40px;
+}
+#svgTiktok{
+    fill: white;
+    width: 40px;
+    height: 40px;
+}
+#svgRodape{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+   width: 100%;
+   margin-bottom: 50%;
+}
+#rodapeRedesSociais{
+    width: 9%;
+}
+#voltaraoTopo{
+    color: white;
+    
+   text-decoration: none;
+}
+#formasDepagamento1{
+    font-size: 18px;
+    color: white;
+    font-weight: 550;
+}
+#svgVisa{
+    fill: white;
+    width: 40px;
+    height: 40px;  
+}
+#svgMastercard{
+    fill: white;
+    width: 40px;
+    height: 40px; 
+}
+#svgAmex{
+    fill: white;
+    width: 40px;
+    height: 40px;  
+}
+#svgPix{
+    fill: white;
+    width: 40px;
+    height: 40px;   
+}
+#rodape2{
+    width: 100%;
+    height: 18vh;
+    background-color: #FC81A0; 
+    text-align: center;
+    padding-top: 2%;
+}
+#politicaEprivacidade{
+    font-size: 14px;
+    color: white;
+}
+#todosos{
+    font-size: 14px;
+    color: white;
+}
+#contato1{
+    font-size: 14px;
+    color: white;
+}
+#setaLado{
+    width: 14px;
+    height: 14x;
+}
+#informacoesRodape{
+    width: 12%;
+}
+#setaCima{
+    width: 14px;
+    height: 14x;
+}
